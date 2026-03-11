@@ -1,5 +1,9 @@
 .main-content{
-    color: white;
-    background-color: black;
+    color: black;
+    background-color: #e2e2e2;
     text-align: center;
+}
+.table,th,td{
+    border: 1px solid gray;
+    border-collapse: collapse;
 }
