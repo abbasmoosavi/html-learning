@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        .container {
+            column-gap: 10px;
+        }
+    </style>
+</head>
+
+<body class="container">
+    <form method="get" action="./index.html">
+        <fieldset>
+            <legend>User:</legend>
+            <datalist></datalist>
+            <div>
+                <label for="firstName">First Name:</label>
+                <input type="text" placeholder="Enter your First Name" id="firstName" />
+            </div>
+            <div>
+                <label for="password">Password:</label>
+                <input type="password" placeholder="Enter your Password" id="password" />
+            </div>
+            <div>
+                <input type="checkbox" id="gender">Female</input>
+            </div>
+            <div>
+                <input type="range" id="age" min="18" max="60" placeholder="age" />
+            </div>
+            <div>
+                <input type="submit" title="Send" />
+            </div>
+        </fieldset>
+    </form>
+</body>
+
+</html>
