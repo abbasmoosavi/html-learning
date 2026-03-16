@@ -1,0 +1,16 @@
+table,tr,th,td{
+    border: 1px solid #000;
+    border-collapse: collapse;
+}
+tr:nth-child(even){
+    background-color: gray;
+}
+tr:hover{
+    color: red;
+}
+span{
+    background-color: blue;
+    display: inline-block;
+    width: 50%;
+    visibility: visible;
+}
