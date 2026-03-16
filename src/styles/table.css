@@ -1,3 +1,12 @@
+.main{
+    border: 1px solid gray;
+    position: relative;
+    padding: 20px;
+    margin: 50px auto;
+    height: 100px;
+    /* overflow: auto; */
+    overflow: scroll;
+}
 table,tr,th,td{
     border: 1px solid #000;
     border-collapse: collapse;
@@ -13,4 +22,18 @@ span{
     display: inline-block;
     width: 50%;
     visibility: visible;
+}
+.circle{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: red;
+    position: absolute;
+    /* position: fixed; */
+    /* position: sticky; */
+    top: 0;
+    right: 0;
+}
+img{
+    float: right;
 }
