@@ -1,10 +1,31 @@
-.main-content{
+.main-content {
     color: black;
     background-color: #e2e2e2;
     text-align: center;
 }
-.table,th,td{
+
+.table,
+th,
+td {
     border: 1px solid gray;
     border-collapse: collapse;
     padding: 10px;
+}
+
+div>p {
+    background-color: yellow;
+}
+
+/* div + p{
+    background-color: yellow;
+}
+div ~ p{
+    background-color: yellow;
+} */
+p:first-child {
+    color: aqua;
+}
+p::after{
+    content: 'Hi';
+    color: red;
 }
