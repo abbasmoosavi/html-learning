@@ -1,0 +1,17 @@
+a[target=_blank]{
+    color: yellowgreen;
+}
+
+/* p[title=first]{
+    color: red;
+} */
+
+/* include content is first  */
+/* p[title^=first]{
+    color: red;
+} */
+
+/* include last of content is first  */
+p[title$=first]{
+    color: red;
+}
