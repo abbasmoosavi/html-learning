@@ -25,7 +25,40 @@ div ~ p{
 p:first-child {
     color: aqua;
 }
-p::after{
+
+p::after {
     content: 'Hi';
     color: red;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    width: 100px;
+    padding: 10px;
+    height: 50px;
+    background-color: lightgreen;
+    text-align: center;
+    margin: 1px 0;
+    line-height: 50px;
+    display: inline-block;
+}
+
+li:hover {
+    background-color: #f7f7f7;
+}
+
+li a {
+    /* For display column list */
+    /* display: block;  */
+    text-decoration: none;
+    color: black;
+}
+
+li a:hover {
+    color: blue;
 }
