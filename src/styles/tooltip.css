@@ -28,3 +28,10 @@ body {
 .tooltip:hover .tooltipText {
     visibility: visible;
 }
+
+@media screen and (max-width: 800px) and (min-width:300px) {
+    .flex-container>div {
+        width: 100px;
+    }
+
+}
