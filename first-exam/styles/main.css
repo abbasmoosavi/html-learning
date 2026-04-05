@@ -1,0 +1,58 @@
+body {
+    text-align: center;
+}
+
+.header {
+    display: block;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 0;
+    background-color: aquamarine;
+    text-align: center;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    display: inline-block;
+    width: 100px;
+    padding: 10px;
+    height: 50px;
+    text-align: center;
+    margin: 1px 0;
+    line-height: 50px;
+}
+
+li a {
+    text-decoration: none;
+    color: black;
+}
+
+li>div {
+    cursor: pointer;
+    color: red;
+}
+
+.dropdown-content {
+    display: none;
+    z-index: 1;
+    background-color: black;
+    color: white;
+    position: absolute;
+    width: 200px;
+    height: 500px;
+    line-height: 50px;
+}
+
+li>div:hover .dropdown-content {
+    display: block;
+}
+
+/* .about-us:hover .about-us {
+    color: red;
+} */
